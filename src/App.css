@@ -1,0 +1,43 @@
+span{
+  font-size: larger;
+  font-weight: 600;
+  color: rgb(255, 174, 87);
+}
+h1{
+  color:white;
+}
+.outer-div {
+  background-color: rgb(189, 239, 249);
+  padding: 5px;
+  display: block;
+  width: 400px;
+  margin: 20px auto;
+}
+
+.outer-div img {
+  display: block;
+  width: 200px;
+  margin: 20px auto;
+}
+
+.outer-div input {
+  display: inline-block;
+  width: 200px;
+  margin: 20px 3px 0 70px;
+  height:20px;
+  border:2px solid rgb(92, 193, 255);
+  color:rgb(210, 38, 248);
+  font-size: 15px;
+}
+
+.outer-div button {
+  display: inline-block;
+  height:25px;
+  font-size: 15px;
+  background-color: rgb(54, 255, 238);
+  color: white;
+  border:none;
+}
+.outer-div button:hover{
+  background-color: rgb(36, 209, 209);
+}

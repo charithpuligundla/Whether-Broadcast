@@ -1,0 +1,5 @@
+body{
+    background: linear-gradient(-10deg,rgb(113, 231, 227),rgb(87, 87, 200));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
